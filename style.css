@@ -108,15 +108,35 @@ hr {
   border-top: 1px solid #aaa;
 }
 
+.emoticon {
+  font-family: Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.happy-photos {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.happy-photos img {
+  flex: 0 0 auto;
+}
+
+.happy-photos img,
+.sleeping-cat {
+  display: block;
+  width: 170px;
+  max-width: 22vw;
+  height: auto;
+}
+
 .sleeping-cat {
   position: fixed;
   right: 60px;
   bottom: 6px;
   z-index: 10;
-  display: block;
-  width: 170px;
-  max-width: 22vw;
-  height: auto;
   pointer-events: none;
 }
 
@@ -141,11 +161,15 @@ hr {
     margin-bottom: 20px;
   }
 
+  .happy-photos img,
+  .sleeping-cat {
+    width: 125px;
+    max-width: 30vw;
+  }
+
   .sleeping-cat {
     right: 40px;
     bottom: 4px;
-    width: 125px;
-    max-width: 30vw;
   }
 
 }
