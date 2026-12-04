@@ -39,7 +39,7 @@
 
         <p>
           If you would like to learn more about me, you are very welcome to have a look at my 
-          <a href="CV_KLin_2026_10.pdf" target="_blank" rel="noopener noreferrer">resume</a>.
+          <a href="CV_KLin-Dec-4.pdf" target="_blank" rel="noopener noreferrer">resume</a> (last updated in December 2026).
         </p>
 
         <h2>Contact</h2>
@@ -163,20 +163,43 @@
     <details id="happy-hour" class="collapsible-section" open>
       <summary>Happy Hour</summary>
       <p>
-        I love cats and baking.
+        I am a big fan of cats and baking.
       </p>
       <div class="happy-photos">
-        <img src="Nina_working.jpeg" alt="Nina at work" loading="lazy">
-        <img src="Nina_bike.jpeg" alt="Nina and biking" loading="lazy">
-        <img src="Nina_bbq.jpeg" alt="Nina and a barbecue" loading="lazy">
-        <img src="Nina_tarte.jpeg" alt="Nina and a tart" loading="lazy">
-        <img src="Nina_attack.jpeg" alt="Nina on the attack" loading="lazy">
-        <img src="Nina_cookie.jpeg" alt="Nina and cookies" loading="lazy">
+        <a href="Nina_working.jpeg" data-caption="Mon CHATgpt est finito" data-caption-lang="fr" aria-label="Enlarge photo: Nina at work" aria-haspopup="dialog">
+          <img src="Nina_working.jpeg" alt="Nina at work" loading="lazy">
+        </a>
+        <a href="Nina_bike.jpeg" data-caption="Vélo réservé" data-caption-lang="fr" aria-label="Enlarge photo: Nina and biking" aria-haspopup="dialog">
+          <img src="Nina_bike.jpeg" alt="Nina and biking" loading="lazy">
+        </a>
+        <a href="Nina_bbq.jpeg" data-caption="BBQ potichat" data-caption-lang="fr" aria-label="Enlarge photo: Nina and a barbecue" aria-haspopup="dialog">
+          <img src="Nina_bbq.jpeg" alt="Nina and a barbecue" loading="lazy">
+        </a>
+        <a href="Nina_tarte.jpeg" data-caption="A joint work: tarte aux figues" data-caption-lang="en" aria-label="Enlarge photo: Nina and a tart" aria-haspopup="dialog">
+          <img src="Nina_tarte.jpeg" alt="Nina and a tart" loading="lazy">
+        </a>
+        <a href="Nina_attack.jpeg" data-caption="Paf ! Paf ! 🥊" data-caption-lang="fr" aria-label="Enlarge photo: Nina on the attack" aria-haspopup="dialog">
+          <img src="Nina_attack.jpeg" alt="Nina on the attack" loading="lazy">
+        </a>
+        <a href="Nina_cookie.jpeg" data-caption="C’est suspect…" data-caption-lang="fr" aria-label="Enlarge photo: Nina and cookies" aria-haspopup="dialog">
+          <img src="Nina_cookie.jpeg" alt="Nina and cookies" loading="lazy">
+        </a>
       </div>
       <p class="happy-caption">
         Unfortunately, living with my cat Nina and baking in peace seem to be mutually exclusive <span class="emoticon">(T_T)</span>.
       </p>
     </details>
+
+    <dialog class="photo-viewer" aria-labelledby="photo-caption">
+      <button class="photo-viewer-close" type="button" aria-label="Close enlarged photo" autofocus>×</button>
+      <button class="photo-viewer-prev" type="button" aria-label="Previous photo">‹</button>
+      <button class="photo-viewer-next" type="button" aria-label="Next photo">›</button>
+      <figure>
+        <img class="photo-viewer-image" alt="">
+        <figcaption id="photo-caption" aria-live="polite"></figcaption>
+      </figure>
+    </dialog>
+    <script src="gallery.js" defer></script>
 
     <img
       class="sleeping-cat"
